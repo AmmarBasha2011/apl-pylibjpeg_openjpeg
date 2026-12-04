@@ -1,0 +1,20 @@
+{
+  "name": "pylibjpeg_openjpeg",
+  "package": "pylibjpeg-openjpeg",
+  "version": "1.0.0",
+  "title": "مكتبة pylibjpeg_openjpeg — مكتبة openjpeg للغة APL للغة APL",
+  "description": "مكتبة openjpeg للغة APL. كلمات عربية للغة APL تلف حزمة openjpeg.",
+  "entry": "pylibjpeg_openjpeg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pylibjpeg-openjpeg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pylibjpeg_openjpeg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pylibjpeg_openjpeg"
+}
